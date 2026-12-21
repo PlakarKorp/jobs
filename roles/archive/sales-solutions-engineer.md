@@ -1,5 +1,7 @@
 # Sales / Solutions Engineer
 
+> **Status: ✅ Filled (Hired).** This role is closed. Archived here for reference.
+
 **Location:** Europe (Remote) · **Type:** Full-time · **Stage:** Pre-Series A  
 **Contact:** victor@plakar.io
 

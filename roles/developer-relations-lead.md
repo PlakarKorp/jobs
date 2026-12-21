@@ -1,6 +1,6 @@
 # Developer Relations Lead
 
-**Location:** North America (Remote) · **Type:** Full-time · **Stage:** Pre-Series A  
+**Location:** Europe (Remote) · **Type:** Full-time · **Stage:** Pre-Series A  
 **Contact:** victor@plakar.io
 
 ---
