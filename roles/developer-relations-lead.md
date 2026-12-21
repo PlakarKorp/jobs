@@ -1,4 +1,4 @@
-# Developer Relations Lead
+# Developer Advocate
 
 **Location:** Europe (Remote) · **Type:** Full-time · **Stage:** Pre-Series A  
 **Contact:** victor@plakar.io
@@ -11,22 +11,25 @@ Plakar is the **open resilience-as-code platform** for enterprises preparing for
 
 We raised a **$3M pre-seed** led by [Seedcamp](https://seedcamp.com), with Kima Ventures, HelloWorld, and angels including **Olivier Pomel** (Datadog), **Solomon Hykes** (Docker), and **Alexandre Yazdi** (Voodoo).
 
-We are building from scratch in the open, and we need our first Developer Relations hire to help us grow the global DevOps and SRE community around Plakar. The open-source repo is live, early users are coming in, and the community is yours to shape.
+We are building from scratch in the open, and we need our first full-time Developer Advocate to help us grow the global DevOps, SRE and self-hosting community around Plakar. The open-source repo is live, early users are coming in, and the community is yours to shape.
 
 ---
 
 ## The Role & What You'll Be Doing
 
-You are Plakar's bridge to the DevOps/SRE world. You own the community, the content, and the feedback loop back to product, end to end.
+You are Plakar's bridge to the DevOps/SRE and homelab world. You own the community, the content, and the feedback loop back to product, end to end. This is a hands-on role: you ship something most days.
 
 **Community & Advocacy**  
-Run Plakar's community, build and moderate Discord and GitHub engagement, and represent us at key industry events such as KubeCon, SREcon, HashiConf, and FOSDEM with talks and workshops that make practitioners want to try Plakar the same day.
-
-**Open-Source Adoption & Developer Experience**  
-Own the first-run experience: README to working backup in under 10 minutes. Manage the contributor funnel from good-first-issues to core maintainers. For strategic integrations (Kubernetes, PostgreSQL, Terraform, etc), you drive the communication and positioning directly. For the long tail (S3-compatible NAS devices, IMAP, Synology, Raspberry Pi, home-lab stacks), you design and run community programs (bounties, contributor sprints, good-first-issue campaigns) that make the ecosystem build itself.
+Run Plakar's community day to day. Be the person who answers on Discord and community.plakar.io, keeps GitHub discussions moving, and replies wherever Plakar comes up on social. Show up where practitioners already hang out, homelab and self-hosted communities included, and earn Plakar a name there. Back our presence at events such as KubeCon and FOSDEM with a talk or a workshop when it counts.
 
 **Technical Content**  
-Own the technical narrative around Plakar's architecture, integrations, and ecosystem. Write and produce content that makes practitioners understand why Plakar is different and want to try it: architecture deep dives, integration guides, benchmark write-ups. Quality and strategic relevance over volume.
+Tutorials, how-to videos, integration guides, benchmark write-ups: you test things, then show people how, on Discord, on social and on video. Cadence matters here. An idea in the morning should be a video by the evening, not a project that takes weeks. Cut the scope and ship.
+
+**Open-Source Adoption & Developer Experience**  
+Own the first-run experience: README to working backup in under 10 minutes. Manage the contributor funnel from good-first-issues to core maintainers. For strategic integrations (Kubernetes, PostgreSQL, Terraform, etc), you drive the communication and positioning directly, and you build the small integrations yourself when that is the fastest way to ship one. For the long tail (S3-compatible NAS devices, IMAP, Synology, Raspberry Pi, home-lab stacks), you design and run community programs (bounties, contributor sprints, good-first-issue campaigns) that make the ecosystem build itself.
+
+**Creators & Champions**  
+Work with the creators who already have the audience we want. Design and run a champions program for the customers and community members who carry Plakar forward, gifts included.
 
 **Product Feedback**  
 Turn community signals into a monthly structured report for the founding team. Run beta programs for new features. Be the voice of the developer inside Plakar.
@@ -37,7 +40,8 @@ Turn community signals into a monthly structured report for the founding team. R
 
 **Non-negotiables**
 - You can set up a Plakar backup pipeline yourself. Technical depth is table stakes with this audience; you cannot fake it with DevOps/SREs.
-- Native or C2 English. All content and community communications are in English.
+- Native-level English. All content and community communications are in English.
+- You work on your own. You pick a subject, build or test what it needs, and publish it without waiting on the engineering team.
 - You know how open-source communities actually work: contributor norms, governance, the unwritten rules.
 - You speak the language: RTO, RPO, immutable storage, deduplication, GitOps, zero-trust.
 
@@ -48,4 +52,4 @@ Turn community signals into a monthly structured report for the founding team. R
 - You shipped when it mattered. A good tutorial today beats a perfect one next quarter.
 
 **How to apply**  
-Send a short note + anything that shows your work (writing, talks, GitHub, community projects) to **victor@plakar.io** with subject: `DevRel Lead: [Your Name]`. We read everything and reply to everyone.
+Send a short note + anything that shows your work (writing, talks, GitHub, community projects) to **victor@plakar.io** with subject: `Developer Advocate: [Your Name]`. We read everything and reply to everyone.

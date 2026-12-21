@@ -8,7 +8,7 @@ Open roles at [Plakar](https://plakar.io). Job descriptions live here so they're
 
 | Role                                                                | Team                          | Location                         | Status  |
 | ------------------------------------------------------------------- | ----------------------------- | -------------------------------- | ------- |
-| [Developer Relations Lead](./roles/developer-relations-lead.md)     | Community & Growth            | Remote / Europe                  | 🟢 Open |
+| [Developer Advocate](./roles/developer-relations-lead.md)           | Community & Growth            | Remote / Europe                  | 🟢 Open |
 
 ---
 
